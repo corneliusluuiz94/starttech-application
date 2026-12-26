@@ -18,6 +18,10 @@ React frontend + Golang backend + Kubernetes manifests for the StartTech DevOps 
 - **Infrastructure as Code:** Terraform (see `starttech-infra`)
 - **CI/CD:** GitHub Actions
 
+### Runtime architecture
+
+![AWS runtime architecture](docs/aws-runtime-architecture.svg)
+
 ---
 
 # Repository Structure
